@@ -4,48 +4,48 @@
 
 @layer base {
   :root {
-    --background: 60 56% 91%; /* Light Sand (#F5F5DC) */
-    --foreground: 46 25% 20%; /* Dark Brownish tone */
-    --card: 60 30% 96%;
-    --card-foreground: 46 25% 20%;
-    --popover: 60 30% 96%;
-    --popover-foreground: 46 25% 20%;
-    --primary: 46 100% 70%; /* Warm Yellow (#FFDA63) */
-    --primary-foreground: 46 100% 10%;
-    --secondary: 181 30% 80%; /* Lighter green */
-    --secondary-foreground: 181 49% 20%;
-    --muted: 60 20% 85%;
-    --muted-foreground: 60 10% 45%;
-    --accent: 181 49% 43%; /* Green (#38A3A5) */
-    --accent-foreground: 181 49% 95%;
-    --destructive: 0 84.2% 60.2%;
-    --destructive-foreground: 0 0% 98%;
-    --border: 60 20% 80%;
-    --input: 60 20% 88%;
-    --ring: 46 100% 70%;
+    --background: 47 33% 85%; /* Parchment */
+    --foreground: 30 25% 20%; /* Dark Brown */
+    --card: 47 33% 90%;
+    --card-foreground: 30 25% 20%;
+    --popover: 47 33% 90%;
+    --popover-foreground: 30 25% 20%;
+    --primary: 45 90% 65%; /* Hufflepuff Gold */
+    --primary-foreground: 30 25% 10%;
+    --secondary: 120 25% 85%; /* Muted Green */
+    --secondary-foreground: 120 25% 20%;
+    --muted: 47 20% 75%;
+    --muted-foreground: 30 15% 40%;
+    --accent: 120 35% 45%; /* Earthy Green */
+    --accent-foreground: 47 33% 95%;
+    --destructive: 0 70% 50%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 47 25% 75%;
+    --input: 47 25% 80%;
+    --ring: 45 90% 65%;
     --radius: 0.8rem;
   }
 
   .dark {
-    --background: 120 25% 10%;
-    --foreground: 45 30% 92%;
-    --card: 120 15% 12%;
-    --card-foreground: 45 30% 92%;
-    --popover: 120 15% 10%;
-    --popover-foreground: 45 30% 92%;
-    --primary: 46 100% 60%;
-    --primary-foreground: 46 100% 10%;
-    --secondary: 181 30% 20%;
-    --secondary-foreground: 181 30% 90%;
-    --muted: 120 15% 20%;
-    --muted-foreground: 45 20% 60%;
-    --accent: 181 49% 53%;
-    --accent-foreground: 0 0% 98%;
-    --destructive: 0 62.8% 30.6%;
-    --destructive-foreground: 0 0% 98%;
-    --border: 120 15% 25%;
-    --input: 120 15% 25%;
-    --ring: 46 100% 60%;
+    --background: 30 20% 12%; /* Deep Earth Brown */
+    --foreground: 47 25% 88%; /* Light Parchment */
+    --card: 30 20% 16%;
+    --card-foreground: 47 25% 88%;
+    --popover: 30 20% 12%;
+    --popover-foreground: 47 25% 88%;
+    --primary: 45 80% 60%; /* Hufflepuff Gold */
+    --primary-foreground: 30 25% 10%;
+    --secondary: 120 15% 25%; /* Dark Muted Green */
+    --secondary-foreground: 120 15% 85%;
+    --muted: 30 15% 22%;
+    --muted-foreground: 47 15% 60%;
+    --accent: 120 30% 55%; /* Brighter Earthy Green */
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 60% 45%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 30 20% 25%;
+    --input: 30 20% 22%;
+    --ring: 45 80% 60%;
   }
 }
 
