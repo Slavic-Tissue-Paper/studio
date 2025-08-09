@@ -1,8 +1,8 @@
 'use client';
 
-import { useFormState, useFormStatus } from 'react-dom';
+import { useActionState, useEffect } from 'react';
+import { useFormStatus } from 'react-dom';
 import { getHerbologyTips } from '@/app/herbology-tutor/actions';
-import { useEffect } from 'react';
 import { useToast } from '@/hooks/use-toast';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
@@ -31,7 +31,7 @@ function SubmitButton() {
 }
 
 export function HerbologyTutorForm() {
-  const [state, formAction] = useFormState(getHerbologyTips, initialState);
+  const [state, formAction] = useActionState(getHerbologyTips, initialState);
   const { toast } = useToast();
 
   useEffect(() => {
