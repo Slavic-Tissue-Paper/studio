@@ -25,7 +25,7 @@ export function Header() {
             <Button variant="default" asChild className="font-bold">
               <Link href="/herbology-tutor">
                 <Search className="mr-2 h-4 w-4" />
-                AI Tutor
+                Ask Professor Sprout
               </Link>
             </Button>
           </nav>
@@ -33,7 +33,7 @@ export function Header() {
             <Button variant="default" size="icon" asChild>
               <Link href="/herbology-tutor">
                 <Search className="h-5 w-5" />
-                <span className="sr-only">AI Tutor</span>
+                <span className="sr-only">Ask Professor Sprout</span>
               </Link>
             </Button>
           </div>
