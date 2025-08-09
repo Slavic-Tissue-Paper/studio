@@ -28,7 +28,7 @@ export default function RootLayout({
           rel="stylesheet"
         />
       </head>
-      <body className="font-body antialiased min-h-screen flex flex-col bg-background">
+      <body className="font-body antialiased min-h-screen flex flex-col bg-background bg-hufflepuff-pattern">
         <Header />
         <main className="flex-grow container mx-auto px-4 py-8 md:py-12">
           {children}
