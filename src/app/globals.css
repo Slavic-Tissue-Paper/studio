@@ -4,7 +4,7 @@
 
 @layer base {
   :root {
-    --background: 45 90% 88%; /* Parchment Yellow */
+    --background: 45 85% 64%; /* Mimosa Yellow */
     --foreground: 35 40% 25%; /* Rich Brown */
     --card: 45 85% 92%;
     --card-foreground: 35 40% 25%;
@@ -27,7 +27,7 @@
   }
 
   .dark {
-    --background: 45 90% 88%; /* Parchment Yellow */
+    --background: 45 85% 64%; /* Mimosa Yellow */
     --foreground: 35 40% 25%; /* Rich Brown */
     --card: 45 85% 92%;
     --card-foreground: 35 40% 25%;
