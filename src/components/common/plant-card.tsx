@@ -7,12 +7,12 @@ interface PlantCardProps {
 
 export function PlantCard({ plant }: PlantCardProps) {
   return (
-    <Card className="shadow-lg hover:shadow-xl transition-shadow duration-300 flex flex-col justify-between aspect-square">
+    <Card className="shadow-lg hover:shadow-xl transition-shadow duration-300 flex flex-col justify-center items-center text-center p-4 aspect-square">
       <CardHeader>
         <CardTitle className="font-headline text-primary">{plant.name}</CardTitle>
       </CardHeader>
       <CardContent>
-        <p className="text-muted-foreground line-clamp-4">{plant.description}</p>
+        <p className="text-muted-foreground">{plant.description}</p>
       </CardContent>
     </Card>
   );
