@@ -38,7 +38,7 @@ export default function Home() {
           Welcome to the Handbook
         </h1>
         <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
-          Discover the fascinating flora of the wizarding world. Hover over a plant to learn more.
+          Discover the fascinating flora of the wizarding world. 
         </p>
       </div>
 
