@@ -9,10 +9,10 @@ export default function HerbologyTutorPage() {
             <WandSparkles className="h-8 w-8 text-primary" />
         </div>
         <h1 className="text-4xl md:text-5xl font-bold font-headline text-primary">
-          AI Herbology Tutor
+          Ask Professor Sprout
         </h1>
         <p className="text-lg text-muted-foreground">
-          Have a question for Professor Sprout? Ask away!
+          Have a question for the Professor? Ask away!
         </p>
       </div>
 
